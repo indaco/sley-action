@@ -1,0 +1,9 @@
+node_modules/
+coverage/
+
+# Do NOT ignore dist/ - it must be committed for GitHub Actions
+# Override global gitignore that may exclude dist/
+!dist/
+
+*.tgz
+*.log

@@ -1,0 +1,29 @@
+# sley configuration file
+# Documentation: https://github.com/indaco/sley
+
+# Enabled plugins:
+#   - commit-parser
+#   - tag-manager
+#   - changelog-generator
+#   - dependency-check
+
+path: .version
+
+plugins:
+  commit-parser: true
+  tag-manager:
+    enabled: false
+  changelog-generator:
+    enabled: true
+    repository:
+      auto-detect: true
+    use-default-icons: true
+    contributors:
+      enabled: true
+  dependency-check:
+    enabled: true
+    auto-sync: true
+    files:
+      - path: package.json
+        field: version
+        format: json

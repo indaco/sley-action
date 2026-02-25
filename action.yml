@@ -1,0 +1,28 @@
+name: "sley Action"
+description: "Install and set up the sley CLI for semantic version management"
+author: "indaco"
+
+branding:
+  icon: "tag"
+  color: "blue"
+
+inputs:
+  version:
+    description: >-
+      Version of sley to install.
+      Examples: "1.2.3", "latest"
+    required: false
+    default: "latest"
+  token:
+    description: >-
+      GitHub token for API requests to resolve versions and avoid rate limits.
+    required: false
+    default: ${{ github.token }}
+
+outputs:
+  version:
+    description: "The installed version of sley"
+
+runs:
+  using: "node24"
+  main: "dist/index.js"
